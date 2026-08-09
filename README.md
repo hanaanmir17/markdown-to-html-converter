@@ -13,3 +13,7 @@ If no output path is given, it defaults to the input filename with a `.html` ext
 ## Author
 
 Hanaan Mir
+
+## License
+
+MIT
