@@ -28,7 +28,7 @@ def convert(markdown_text):
       in_list = False
     if not stripped:
       html_lines.append("")
-    elif stripped.startswith("#"):
+    elif re.match(r"#{1,6} ", stripped):
       html_lines.append(convert_line(stripped))
     else:
       html_lines.append(f"<p>{convert_line(stripped)}</p>")
